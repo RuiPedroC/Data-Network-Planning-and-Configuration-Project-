@@ -1,0 +1,9 @@
+Vlan Router
+
+int e0/1.10
+encapsulation dot1Q 10
+(ip da sub rede da vlan)
+
+para a 99->a que n tem marcação
+encapsulation dot1Q 99 native 
+(ip da sub rede da vlan)

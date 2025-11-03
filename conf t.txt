@@ -1,0 +1,17 @@
+conf t
+enable secret cisco
+service password-encryption
+line vty 0 4
+transport input telnet
+password cisco
+login
+exec-timeout 0
+exit
+line console 0
+password cisco
+login
+logging syncronous
+exit
+banner login # Bem Vindo ao Router RX-XXXX #
+end
+copy run start // wr

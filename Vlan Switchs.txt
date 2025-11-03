@@ -1,0 +1,13 @@
+Vlan Switchs
+(Vlan 99->Sem Marcação)
+int e0/0 virada po router
+switchport trunk encapsulation dot1q
+switchport trunk native vlan 99
+switchport mode trunk
+
+int vlan 99
+ip add (ip)
+
+Vlan normal 
+switchport mode access
+switchport access vlan numero
